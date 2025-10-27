@@ -15,6 +15,9 @@ video game, so I made this intro video. In the interest of not violating
 trademarks I changed the name on the title to "Night Killers 2" instead of
 "StarCraft 2".
 
+Also in the interest of making the code basically immutable, I had this great
+idea of compacting it so it is unreadable.
+
 ### Original Readme.txt
 <pre>
 Night Killers 2 v1.00
